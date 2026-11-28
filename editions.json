@@ -1,0 +1,106 @@
+{
+ "수질": {
+  "notice": "국립환경과학원고시 제2025-53호",
+  "issued": "2025-12-26",
+  "effective": "2025-12-26",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000270180",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159458149",
+  "sha256": "e8157e66ea5d1acfc930d5eed4f341a9ef1664d5f432d986cd08cbc171ff13cc"
+ },
+ "대기": {
+  "notice": "국립환경과학원고시 제2026-17호",
+  "issued": "2026-06-08",
+  "effective": "2026-06-08",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000281328",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168915087",
+  "sha256": "e4697a1061978b972389a49a10813ac67f36026efd6bf3183b84e458dae5b3aa"
+ },
+ "잔류성유기오염물질": {
+  "notice": "국립환경과학원고시 제2022-37호",
+  "issued": "2022-07-25",
+  "effective": "2022-07-25",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000213158",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117601643",
+  "sha256": "5b622699865f335e64b26f98339d90fe53d50993229448a1044e6599bf1a2faf"
+ },
+ "토양": {
+  "notice": "국립환경과학원고시 제2022-38호",
+  "issued": "2022-07-25",
+  "effective": "2022-07-25",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000213159",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=117718411",
+  "sha256": "f8b96e6faf4fb2767c0ceeb4ca49604597b70a6c60cd7fa7fc05288820f55a6d"
+ },
+ "폐기물": {
+  "notice": "국립환경과학원고시 제2025-21호",
+  "issued": "2025-08-06",
+  "effective": "2025-08-06",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000263068",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155595801",
+  "sha256": "1de331981aeb1083c3e366d54786a5fa28954aac56e3a9700c321c74f5bedebf"
+ },
+ "먹는물": {
+  "notice": "국립환경과학원고시 제2026-38호",
+  "issued": "2026-09-14",
+  "effective": "2026-09-14",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000284952",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169163233",
+  "sha256": "0407866f7460288d84419d6f62a838c78c3d6d245779d6a51dd182f1bfe0b2fd"
+ },
+ "악취": {
+  "notice": "국립환경과학원고시 제2024-65호",
+  "issued": "2024-11-13",
+  "effective": "2024-11-13",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000249220",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145263479",
+  "sha256": "54783f59b8d80518cf9dfd658be71971296725a5d9fce76e1579f6a0bcbc00c9"
+ },
+ "소음·진동": {
+  "notice": "국립환경과학원고시 제2026-39호",
+  "issued": "2026-09-14",
+  "effective": "2026-09-14",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000284916",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169162555",
+  "sha256": "75be94a489280ded1554a037294d75d6e23610e4680458c48655fcbfb472896d"
+ },
+ "실내공기질": {
+  "notice": "국립환경과학원고시 제2025-46호",
+  "issued": "2025-11-17",
+  "effective": "2025-11-17",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000267784",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158119411",
+  "sha256": "bc483c58ecdce4c5ac9cf2be062852992c37cddc854179ae88c4355b1f4e457e"
+ },
+ "온실가스": {
+  "notice": "국립환경과학원고시 제2026-15호",
+  "issued": "2026-06-08",
+  "effective": "2026-06-08",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000280276",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164769407",
+  "sha256": "5c3527f8fcc4491b189cb5b9d0aee1e01dd9f3852a0376e2d13e895a9ea0a1c9"
+ },
+ "유해화학물질": {
+  "notice": "국립환경과학원고시 제2019-30호",
+  "issued": "2019-07-31",
+  "effective": "2019-07-31",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000180888",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=44103430",
+  "sha256": "ca29937912d6554972c05fba4434f8f544f4fbdaa3408582dc0b4c73cace413b"
+ },
+ "환경유해인자": {
+  "notice": "국립환경과학원고시 제2025-56호",
+  "issued": "2025-12-26",
+  "effective": "2025-12-26",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000271618",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160579727",
+  "sha256": "a56410c783342daea9b73d3590ca46e11ef75d21134bcad5010c89e416c7ba37"
+ },
+ "빛공해": {
+  "notice": "국립환경과학원고시 제2026-16호",
+  "issued": "2026-06-08",
+  "effective": "2026-06-08",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000280278",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164769455",
+  "sha256": "7f129d151f7efc48d7ca12349918de761fb606dc96ea60e0a370f7185f41225f"
+ }
+}

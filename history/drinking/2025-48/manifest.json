@@ -1,0 +1,628 @@
+{
+ "edition": {
+  "notice": "국립환경과학원고시 제2025-48호",
+  "issued": "2025-12-08",
+  "effective": "2025-12-08",
+  "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000269152",
+  "attachment": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158820913",
+  "sha256": "17f666c7aa79ac34c104db45c1b8202e534b80a05657a41349bd357398aed7d7"
+ },
+ "files": [
+  {
+   "path": "history/drinking/2025-48/1.general/ES_05000_f.pdf",
+   "sha256": "a50a60c84b490f27cdc7b753c10e5818579fa39c0a857af81ac223ed2c52d3dc"
+  },
+  {
+   "path": "history/drinking/2025-48/1.general/ES_05001_a.pdf",
+   "sha256": "aecff46d0e6962632f29614f9364e05ed46e831987520ea0238bbd9a1fcba243"
+  },
+  {
+   "path": "history/drinking/2025-48/1.general/ES_05002.pdf",
+   "sha256": "efa5a47c1a30c7dfa120e7b2c83d4f2e9ee9ebc020156988c108ec33a87f6538"
+  },
+  {
+   "path": "history/drinking/2025-48/1.general/ES_05003_g.pdf",
+   "sha256": "33f1c623799be7e35b9d33358cad164a9c2507a521ce6c13eda78a9ee5cf1354"
+  },
+  {
+   "path": "history/drinking/2025-48/2.general_methods/ES_05130_g.pdf",
+   "sha256": "f1fe138b43fbd5fd4dabc7d7fe5e198883a8de047df8a702991034967858a66c"
+  },
+  {
+   "path": "history/drinking/2025-48/2.general_methods/ES_05171_b.pdf",
+   "sha256": "b62435bd5c70cf628eb8e0d58ad1cd238c4930282b21f39208d538355b024c0a"
+  },
+  {
+   "path": "history/drinking/2025-48/2.general_methods/ES_05172_b.pdf",
+   "sha256": "06d181566fe1be0081a22b351c9b6d3427aa2e180428916ea3520957d08a2d8f"
+  },
+  {
+   "path": "history/drinking/2025-48/2.general_methods/ES_05173_b.pdf",
+   "sha256": "212db057796cbb2905bbd5688e724d192d462955ff8ece983e6609d783e4a220"
+  },
+  {
+   "path": "history/drinking/2025-48/2.general_methods/ES_05174_b.pdf",
+   "sha256": "dc82c5c395849035bc05c8e4214000129c3bb7c528ac040095fd970e625e1cf5"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05301_1e.pdf",
+   "sha256": "76a6ca56acef8e436ed49b171c9c0789221de7bd92c94486bbbed7239e03226a"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05302_1e.pdf",
+   "sha256": "a18bd6f7305226ff6c09aea4e0c8ae9f7932e2112807395c762d6a8bdfdfaff1"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05302_2d.pdf",
+   "sha256": "8f05bdb14e9223760a01595692de5bc8ae8b768151990dbacca6cc98824e7935"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05303_1d.pdf",
+   "sha256": "981531bce850334a005b018fff31fa4dff1c43fd8e094bee3639af82f4e6a7e2"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05304_1d.pdf",
+   "sha256": "1b66110291938392c52f2428c8bbc04b2a3ae4477da329fbe1e6b02845c6903a"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05305_1e.pdf",
+   "sha256": "f8d5a36ce75cef9bc6246ca84298d471df81949e49743885d994afee4e9fbe03"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05305_2b.pdf",
+   "sha256": "e582f8f7ec25d9cefeb85c1385db96f14e2d5e6c34c28e8c7b27503ea02ad773"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05306_1d.pdf",
+   "sha256": "844924870994a57899583cfb84f8b3a532c3459723b78b802079c9602710644c"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05307_1e.pdf",
+   "sha256": "b038b38781281c6ba04e5998a46a72e61268e74951ce3573650571ffed093d94"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05308_1f.pdf",
+   "sha256": "6043d608af406479c915fa70111fb7f5214d8ccd90229476cdd0ba598df9ba73"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05309_1f.pdf",
+   "sha256": "083e48596cd46f80b7f614fc65a85033d743657eb1a38cb6ef0a13d606ab4062"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05309_2d.pdf",
+   "sha256": "ba9ed5a3d13e193b3620be5e70470c685ca977735a004f5b70e2321488aba133"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05310_1c.pdf",
+   "sha256": "8827e2dd47da5005b0cfd712cc247b406c2112498dad1245c001d828cf67c43b"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05310_2c.pdf",
+   "sha256": "74491fc9378b3a83e190331f45be63e478b5ea4cc8f5b8a3b19c97a3756f183d"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05310_3b.pdf",
+   "sha256": "3c04f19def20998f03eca331147a960d455444dece0d39072154fbd2953dd0ab"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05311_1d.pdf",
+   "sha256": "a7b1d6bdef75ef3f073e69a9433d01375074860ac5ab6a923c0007d10990368a"
+  },
+  {
+   "path": "history/drinking/2025-48/3.general_items/ES_05311_2d.pdf",
+   "sha256": "b68c4b6c882cd7e6e7c24c152e363792904149a690e44abd9cea31783ebc5dc9"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05351_1b.pdf",
+   "sha256": "4ec43762e5ff5598269cf40fa7515a8f6b5180ace8624f95a1b40da6a25ce7e9"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05351_2d.pdf",
+   "sha256": "de919e01b3815e100a5d7a55c0157a8019ce9c900f8a6493170f4e0c7e54e23b"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05351_a.pdf",
+   "sha256": "d789147bb306cf1b72a11d57dd1d6066b565a38f0a5ae2d605be0c3f85719097"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05352_1f.pdf",
+   "sha256": "4cf686f6f0367e3e8dd0a9f23b2fd6152b20ec484a7010ac8e4b1ac9db9adf43"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05352_2d.pdf",
+   "sha256": "872b0daeb9d9cfc575af8f93d72e62acb7a85fb4be7d28e4020da898d3959dcb"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05353_1f.pdf",
+   "sha256": "abfeb4c9dc8ba95a149fc2ea2bd5f4da6ccf8d0a0f36ad4239e356fe69ab9971"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05353_2d.pdf",
+   "sha256": "05f0c2cf319b13a8684ad7de794128fcbd9d32306ccfb85065af236dfdc9c6d4"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05353_3c.pdf",
+   "sha256": "f2c5a63a7c914085aebc90fa19e4e9326d0ea719fc7fb6626e66998f3d9f54c0"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05354_1b.pdf",
+   "sha256": "bee5766512dd4cc28890e507e4279ca4cabdece11da12e41161a04cf4a6fa3da"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05354_2c.pdf",
+   "sha256": "1ae20ba026ca00e02f1872332f0ad9db4326574154b081ca05ee532face0ab4e"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05354_a.pdf",
+   "sha256": "67a0357fc3481b1dccbc86d96a346fe21f53f03e11d30541e9369b84c1bcaace"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05355_1b.pdf",
+   "sha256": "e2849fc7b70d08821939e730d713bc1dcca3651628514079d1c4de5046462e75"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05355_2b.pdf",
+   "sha256": "46c2ed62dc963471ccfed802ee73137a938b0e3ee1f4ce46b15401259abfdef9"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05355_a.pdf",
+   "sha256": "3dab04b7c2eabaca84b9d568a809fa32463a536ec6010c96ff0683220b52d320"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05356_1b.pdf",
+   "sha256": "156ce2f7d49f8ad4cdb450319ead953d986000a6043220dbebb02fc6f2f8cc45"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05356_2c.pdf",
+   "sha256": "de90398550124bd9455eeff5f04ae702bce155d92375571c56b576c4f56c74c5"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05356_a.pdf",
+   "sha256": "cc78b944f0cf76c29c69f47870f2c5fd82d0803f2b59f64dc485cfe7b8354d1c"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05357_1e.pdf",
+   "sha256": "86ec00bf69d83e130e2b75641ce79e0111c452f38238dbb7c2ec5451ea9c5be5"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05357_b.pdf",
+   "sha256": "363369fb1f184ae3c0b27658fa1ee9562763ec2b8ecace0d608f9ae6bd10e6cb"
+  },
+  {
+   "path": "history/drinking/2025-48/4.ions/ES_05358_1e.pdf",
+   "sha256": "56b7f7df67fab7a598765b967f43606a7aea10d573b0cf0265f08ae3054aea42"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05400_1h.pdf",
+   "sha256": "c9675272fe2731656f1bed8f43951947127f2afed3e0e6adbdbdf319f36c9eed"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05400_2g.pdf",
+   "sha256": "8b9b81c0da061a74d1fb9d4320da3d3eb08b9c5389390b754d3b33c839d7103d"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05400_3j.pdf",
+   "sha256": "e880f0e752991d43255cd85af1fe2802957213333342b1983c79ce352068b3cf"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05400_f.pdf",
+   "sha256": "91914dac5f0cee1a2da8079aa72c2339628714973abfe088fb3570b26e7bb8dd"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05401_1d.pdf",
+   "sha256": "903e47482c933d2db32138e18935622e53d3dd6354b46ce7a068471c1c254ce4"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05401_2d.pdf",
+   "sha256": "76f32d0136b858947a32a5da30926027a25f47df01edc6e5afc65c4bce4f6d18"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05401_3d.pdf",
+   "sha256": "f454ccd22fb8720097ecad82e14ee72ddf2ec74cf42e0edb1a0f8290550d3746"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05401_d.pdf",
+   "sha256": "699be4af3307ec9d6ca6a1c39d22bd404628dd1bf7068de4be96e881092600cb"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05402_1d.pdf",
+   "sha256": "b105680f48c83b6211738f068dcba365112731445283f9039b75be3f67ced3dc"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05402_2d.pdf",
+   "sha256": "eb2a5b60ba78d0666bb7dc18c3f5bb3b3e79e6a9264bce4672396072afe6dcee"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05402_3d.pdf",
+   "sha256": "e7b62ac6dde98355d86c5f48a691323fc5fc9386bb3e55e8a7714ffd97285d96"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05402_4d.pdf",
+   "sha256": "5be3b8444e5f13f3b4b3ea480a1220c86f54961c48c4961117f607ecca50b9db"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05402_d.pdf",
+   "sha256": "4c8784c53173d8da326895369ae2ec835f1a5e9b991ea9c9b073555c5f007179"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05403_1d.pdf",
+   "sha256": "a03d85d67a37c3c757331ba0e92eb2b25b50897cd2706434aa1147b4c0629933"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05403_2d.pdf",
+   "sha256": "fd0ffdb600f5e5435a7202c8a846573e5bbb1f8c0554726be7a5d449b9c8b4b4"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05403_3d.pdf",
+   "sha256": "c07b09fa120388623fab6109e806bea8724779b2061db43342d2ee4134a6d57e"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05403_d.pdf",
+   "sha256": "b3fe64aa3414f1f1e3c256aeb90057c1c94f2819c7a351b1c1149d373417ca08"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05404_1d.pdf",
+   "sha256": "9dec567d92d9280507571492ba80152868928aa674965e52e6a9d877656fbe0e"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05404_2e.pdf",
+   "sha256": "4861f24832a85ead42097e572b903686a57030e6fc635c63a607ec456c89716f"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05404_3b.pdf",
+   "sha256": "1acd401aa9a58caf8dd74f46bd906b5b91c345286145c3ef9164d1126c66fa23"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05404_c.pdf",
+   "sha256": "01dd12d8fc34bbd9213ff5da2ca8fb5b2062d52c2bcac9043df80bd0cdd8e8a2"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05405_1d.pdf",
+   "sha256": "c396a5ea04e890f2646ea1d7df2a45213681eaf995c4216bd88ac95bc8300780"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05405_2d.pdf",
+   "sha256": "2d4fabce9319bb23b1218be4e3aac252f5259e7416e992d17106243adf68fe29"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05405_3d.pdf",
+   "sha256": "9308d5fa99dce796c44041dd80569cdf3851ee64eb26dc3a54b3e38fa5fcb21f"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05405_c.pdf",
+   "sha256": "9634b6806825c7a5e381c8ef6fae36c7fb49ad4ffc892377d37ae309cfccfe62"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05406_1e.pdf",
+   "sha256": "138a724fbe5fa0ac3b8c173e52bf1a454988422b7d1cc757009cb11cf3209e33"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05406_2d.pdf",
+   "sha256": "faf6146e3a81eba9a5bd232f2f0f91e7764e4c538f5100e87b3402fa2a09d28e"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05406_3d.pdf",
+   "sha256": "145c78e1631d197780a484077e6ec7b9ff8f46e3c670bce894c2bb81958e3e50"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05406_d.pdf",
+   "sha256": "d11fb14d7149813c60886871cf47d8c13ee66d653c8ce45b8290795c55b3a886"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05407_1e.pdf",
+   "sha256": "03d40726850b56bfe12a06c2d6e24fed1eddfb02aff00577a904e3adf16ae686"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05407_2d.pdf",
+   "sha256": "82160b0dd805c5ca9863a4152ece371a83bb1e8d7486a918a76d1189d3dda1ff"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05407_3b.pdf",
+   "sha256": "80b502676881dafd8797abd5a14091168f7a2068a03e9e54091fe00e41e909d8"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05407_c.pdf",
+   "sha256": "2c954ba050aaee835aecfa1bf52018db75ca28569fdccb103729ab28f7c58502"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05408_1d.pdf",
+   "sha256": "5b3e6cb713628ded80f672ea07052b7d8cb6d8e9aaaa0c14640a321c62fb1f84"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05408_2d.pdf",
+   "sha256": "8b615b2deeefff382b8a3cc461333ab9f573856bfb69c5fc0638fc924705565f"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05408_3d.pdf",
+   "sha256": "eb8dc2bc7328c36fe405d130ae383659edca01d641e96209465329eec76b108b"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05408_d.pdf",
+   "sha256": "5adf85d69b14ab22ffc8f0d199158eaf9020fdc0545677ca8a243209758b6af5"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05409_1c.pdf",
+   "sha256": "21d7883e58465c41243a5e56486d763b95f5045f81014e61d3ba5d17a69b291d"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05409_2c.pdf",
+   "sha256": "ed30c82dc5d92abec71ecd42ac36e6acbc06373e2c6ec24d632029c29bd5d906"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05409_3c.pdf",
+   "sha256": "08ce4620a97b7a7ab25a839d9ba5d650fc4e28ff195ebc76cbca82ea1f45b7cb"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05409_4c.pdf",
+   "sha256": "ce0014458f1b4951dc656b23031dcc6d62bbfc553a10a7bfa53b1474d15c9384"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05409_c.pdf",
+   "sha256": "ba88cafd6d5bdd55e5fc9342e192d2a194efa09eb26d65033015c2fd6677bf22"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05410_1c.pdf",
+   "sha256": "b8bbe42ea73bd44c72892a58014e7d178f42bc26554e706d0b4e3d77ebaf7ccc"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05410_2c.pdf",
+   "sha256": "52bb0966a15a7716a3e41424304b81d11923bcf8ff3373d6b84c003c3fc21fd4"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05410_3c.pdf",
+   "sha256": "6e360c3073cd8c0f0fcf2e3389f91d669858e7628feef65816f2ec7d53eeaa4e"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05410_4c.pdf",
+   "sha256": "fd01aa403b0f8253969e0241751311f98603252cec412d2677acc39a7d3e0a40"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05410_c.pdf",
+   "sha256": "1d3ab59841fbde3ceeb6c0fa36bd9fece917cdad91edd2bf4df582ca31a8d7e9"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05411_1c.pdf",
+   "sha256": "6c07d9f14e368b2870f5e604001fb01f0943a6e2cbcefc26138bee941a380029"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05411_2c.pdf",
+   "sha256": "d9a95120290b777eddbd9ff525bdfd96f8cb8b1c61179ca622430299b753537b"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05411_3c.pdf",
+   "sha256": "82114d5c3dbf0b6f61077f0d47cff7803c85dc38186937239b6e19ae3693b586"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05411_c.pdf",
+   "sha256": "5a02547c1ef761746439c2638cd59114cc108ed8efd03a87d736a87589d14f6c"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05412_1c.pdf",
+   "sha256": "716373ae44a1aa0b543686da91fe92a322a2991a35e2c14fd7343127a5148275"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05412_2c.pdf",
+   "sha256": "6583b717f614fe2ba88aa7db731cf5e7061e73a02a049b6b605901b61126c85e"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05412_3c.pdf",
+   "sha256": "d6d6f7c93d244e5f798a7bc0c7e3d57c4bbe587cfea68b1fde1625525e40d891"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05412_b.pdf",
+   "sha256": "30c3fc2f9a360b88c9fd2e720fc39ca69d4f27e93e71d48198da4c6f1121e646"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05413_1b.pdf",
+   "sha256": "4c7874569fbdc8bab6b6f92891a70eb6c54638bfeb349aece455b58d96a9c571"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05413_2c.pdf",
+   "sha256": "a8e3aa8d7c778bcefe2e8ace89645fb9487620527b8133cf7f2871d4aef1f371"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05414_1b.pdf",
+   "sha256": "6815f3477fd9e305e5a86f53dfdd7895fe7f8b93d2d4690f69db61afd09d3ed5"
+  },
+  {
+   "path": "history/drinking/2025-48/5.metals/ES_05414_b.pdf",
+   "sha256": "1d3b4b3851c64b2b2093e9063d470226aaff1ba67071406170e3c0c86f6b9732"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05501_1d.pdf",
+   "sha256": "ec14ca02116f1549e2682fd7573583f4f4084287b5ad72317419c69ebe32277e"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05501_2d.pdf",
+   "sha256": "da0dcabb140d572e8ef09cbbbd2d9576057324e99043b77fa916c6fed4136910"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05501_3a.pdf",
+   "sha256": "28e4ae0f16173afdef1aa3ae6a3c9db64ec197d947984daca0cd90901e7e0539"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05501_4a.pdf",
+   "sha256": "34c965dceb250f37ffad5678dd8782260cf2e67f0c69f388bb49f8ab67be4401"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05501_5a.pdf",
+   "sha256": "a6701e9bd9684f2922e6ef0c2ba0d79bf9c3599666ffdded3fc764978a40da16"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05501_6a.pdf",
+   "sha256": "980e73ddb4d192fdb6d1b5c03f272597e6d4df806e66047d9886eb1ef12490ea"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05502_1c.pdf",
+   "sha256": "a529da40cf7689b2a399199fc21447378b86e3b8772d9519f10f65b7a8d6c64a"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05502_2c.pdf",
+   "sha256": "b676a6c545230f28247c55f7ade1c2a63ebcb5480f243ba6a2d0514f45d857e1"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05551_1e.pdf",
+   "sha256": "ec738c1acfbfab06ceb5d72b3d9aae27192e1e5878220599166aa003a44b7270"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05551_2e.pdf",
+   "sha256": "5a8c60b46038c472f075cd4fac33cf5a909b77f4216d747a65facbc615e8f822"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05551_c.pdf",
+   "sha256": "75e6306acda25e6ee26a8b6127cf4950472162a91820639619fe177ddcb7a81b"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05552_1c.pdf",
+   "sha256": "75e97a9d488a848c2ae3a89dc07ef6ea7b9cdcbcdd5a79e7917c67285b876df4"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05552_2c.pdf",
+   "sha256": "df6312249b14bba4ed1ab546d2572f4af721d912f3f80d76f6f7f4cdc9ba2e31"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05553_1c.pdf",
+   "sha256": "b1c1ea4001724a8b50e4e161e37c7a31fe8943ed2f0310cd93242a73c7665ca1"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05553_2b.pdf",
+   "sha256": "ff8b02ac79669901d38672a022e47d3e1d974760b5e3aaa512b1a59ab2a7b331"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05553_3a.pdf",
+   "sha256": "2c21eb48a94acf2b8e441ab744ccb5e250b2a121b01f7b785f911ae1a4cadd22"
+  },
+  {
+   "path": "history/drinking/2025-48/6.organics/ES_05553_4a.pdf",
+   "sha256": "4a54f7c4494b9ff5870b2fe1754ff6c801f1e697c17e51ca194aaa0a4f6bee5d"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05601_1g.pdf",
+   "sha256": "8e82bdc8de06c0ab085062404daf5ea368de3cbe2d5e79710204b733a37c1fe0"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05601_2f.pdf",
+   "sha256": "ca3e690726872265aa9175b0cd4eac1aa0c11668ffd1b8864cc9d20296d4d2ef"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05601_3f.pdf",
+   "sha256": "88ec4a19bfdc5eb057808d6db6ce91d9ec451a28f2d288f8489cd1cdb375febe"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05601_4f.pdf",
+   "sha256": "4d9001ae844b0bbf2b6d7a3b8f896451dd25e35103b77021423e7f723822cba9"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05601_d.pdf",
+   "sha256": "f00f1c5455c190bbcdaf7ec51b9773405eddc985823a482de204fa9307f508f1"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05602_1d.pdf",
+   "sha256": "2dbf8f91e100133bb32e47e31c05541911c9618bd74b5c3d015f173ff7395585"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05602_2d.pdf",
+   "sha256": "f383d04336b28b28705712198ae4c84bd274cb47edf2e4ae0a3811ae5e3ad57e"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05602_3c.pdf",
+   "sha256": "36df887651de52de346375936a71d41002e4a78341f59d4b25168198560699e5"
+  },
+  {
+   "path": "history/drinking/2025-48/7.voc/ES_05602_4d.pdf",
+   "sha256": "044a107c1937d240659dd8a8e9f205ee856fb511efc75c7583859ff37fc593bf"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05701_1g.pdf",
+   "sha256": "e7ca632d87c6e64f83aee3f86202ddd5b8c2c4978af45cd3f8c98b2855638528"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05702_1f.pdf",
+   "sha256": "510cf4e7befd11f5d4cc389447f090bdd656b098a77985600cbbde78935e52d1"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05702_2.pdf",
+   "sha256": "79267962feafb5406e01c34514f77d0ada2aa0a1a88199f505e42dcb4cd11b55"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05703_1e.pdf",
+   "sha256": "c273ae8bc0e14ead531bc00ec62b8979eebe2f540cd4a2d579c908fdd0e3c9e2"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05703_2e.pdf",
+   "sha256": "951aa3dda6f269717bf195ab328c55e9cfba9553d9b5c231c01ac46681fb8cdd"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05703_3e.pdf",
+   "sha256": "91904834b786e396cca185ce784a9bc5d9768091b57c63bbd8007441b36ae632"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05704_1g.pdf",
+   "sha256": "a4777cb4f513c38c06a2caa77dc2935312d073022f1b70c57303e179f392d633"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05704_2b.pdf",
+   "sha256": "356e92b327e8d2772270b8c0e874aa309842f21523d18e067eeba2361474146e"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05704_3a.pdf",
+   "sha256": "c679033a2eee4e57c361d8ec0f5f945a84d4b498cfe948b7c96d42c15740813e"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05705_1f.pdf",
+   "sha256": "01aae1c6103b6ab20d4e12bb5afa06ec3b2046632ae9d9964a659fcf2cfd4ef9"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05705_2f.pdf",
+   "sha256": "ffb0bd949c672ca13378a04b06177f825c98acc60e6654667cb53722c80885ec"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05705_3f.pdf",
+   "sha256": "5f3974d8f0aa87f34574ba78146580a905d3b930226f64cca698996799d22bb0"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05706_1f.pdf",
+   "sha256": "205c1b7827e53c4063a19f4b6480ca16de618028e613d27d89f497ad7887025a"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05707_1f.pdf",
+   "sha256": "0eb7c3e015fc457cc2ccbdcc9ea41526598dcf9ebd5ca12b7185eb58a7e59ff8"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05708_1e.pdf",
+   "sha256": "8a9703d06077f19b49b3c760d32c7b4d9745a009edfa35ffb56f9bd03fb809aa"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05709_1f.pdf",
+   "sha256": "9d754ce60778d27f7e35c2876df96cb2a511f45e624f90816a7cd3557f979f52"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05709_2f.pdf",
+   "sha256": "d994c77a32abb93b91b86f7aa785945eb957c34eefdf653d940e96bcb775504b"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05710_1f.pdf",
+   "sha256": "e6ad3de9c6f6cb8eead56f50f67c1dfdfde363cb54197a5be0bb6924c8885e23"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05710_2f.pdf",
+   "sha256": "75c9cef954d1f0c487b760048f92473ee9c22790aa97d06e001d8a4abbd29534"
+  },
+  {
+   "path": "history/drinking/2025-48/8.microorganisms/ES_05711_1f.pdf",
+   "sha256": "2a2f084820e0591191849c69f0a46b1f675a98f9b04da08dba4172ff11ba94d9"
+  },
+  {
+   "path": "history/drinking/2025-48/9.radioactivity/ES_05801_1.pdf",
+   "sha256": "755ac7b633146626753eb257227e6c4674a72ad37ab31f5920912b0dc2e4d6b4"
+  },
+  {
+   "path": "history/drinking/2025-48/9.radioactivity/ES_05802_1.pdf",
+   "sha256": "97448e501be0b9b1130d6091de355aad8e042078ade41b736282fba5facb03d0"
+  },
+  {
+   "path": "history/drinking/2025-48/9.radioactivity/ES_05803_1.pdf",
+   "sha256": "50938d31c94e4e00054b0016df5dba81b22950e35a096fb200f94ad652eb3115"
+  }
+ ]
+}
